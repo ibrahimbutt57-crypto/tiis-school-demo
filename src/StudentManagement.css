@@ -1,0 +1,187 @@
+
+.student-management {
+  min-height: 100vh;
+  padding: 38px;
+  background: #f4f6fb;
+  color: #17243c;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.sm-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.sm-header span {
+  color: #e44855;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.sm-header h1 {
+  font-size: 29px;
+  margin: 9px 0;
+}
+
+.sm-header p,
+.sm-table-heading p {
+  color: #8490a5;
+  font-size: 13px;
+}
+
+.sm-header-icon {
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  background: white;
+  border-radius: 15px;
+  font-size: 28px;
+}
+
+.sm-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.sm-card {
+  background: white;
+  padding: 24px;
+  border: 1px solid #e9edf4;
+  border-radius: 14px;
+}
+
+.sm-card span {
+  color: #7f8ca0;
+  font-size: 12px;
+}
+
+.sm-card h2 {
+  font-size: 30px;
+  margin: 12px 0 5px;
+}
+
+.sm-card small {
+  color: #29966d;
+  font-size: 11px;
+}
+
+.sm-table-section {
+  background: white;
+  border: 1px solid #e9edf4;
+  border-radius: 15px;
+  padding: 25px;
+}
+
+.sm-table-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.sm-table-heading h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.sm-table-heading p {
+  margin-bottom: 0;
+}
+
+.sm-table-heading input {
+  width: 240px;
+  padding: 12px 15px;
+  border: 1px solid #e1e6ef;
+  border-radius: 9px;
+  outline: none;
+  font-size: 12px;
+}
+
+.sm-table-heading input:focus {
+  border-color: #e44855;
+}
+
+.sm-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.sm-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.sm-table th {
+  background: #f7f8fb;
+  color: #7d8aa0;
+  font-size: 11px;
+  padding: 16px 13px;
+}
+
+.sm-table td {
+  padding: 17px 13px;
+  border-bottom: 1px solid #edf0f5;
+  font-size: 12px;
+}
+
+.sm-table td:first-child {
+  color: #345b91;
+  font-weight: 700;
+}
+
+.sm-status {
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.sm-status.active {
+  background: #e4f7ee;
+  color: #219365;
+}
+
+.sm-status.pending {
+  background: #fff2df;
+  color: #c18126;
+}
+
+.sm-footer {
+  text-align: center;
+  color: #929daf;
+  font-size: 11px;
+  margin-top: 30px;
+}
+
+@media (max-width: 700px) {
+  .student-management {
+    padding: 20px 14px;
+  }
+
+  .sm-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .sm-table-heading {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .sm-table-heading input {
+    width: 100%;
+  }
+
+  .sm-table-section {
+    padding: 15px;
+  }
+}
+
